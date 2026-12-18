@@ -12,7 +12,7 @@ jobs:
     runs-on: cx-public-ubuntu-x64
     steps:
       - name: Setup oras
-        uses: oras-project/setup-oras@5c0b487ce3fe0ce3ab0d034e63669e426e294e4d #v1.2.2
+        uses: step-security/setup-oras@62350b4f522946a0abb6751c6eefcdbc3703616c # v2.0.4
 
       - name: Get current date
         id: date
